@@ -1,0 +1,265 @@
+{
+  "patient_id": "patient_02",
+  "conditions": [
+    {
+      "condition_name": "Malignant melanoma of the left upper back",
+      "category": "cancer",
+      "subcategory": "primary_malignancy",
+      "status": "resolved",
+      "onset": "February 2018",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 9,
+          "span": "Malignant melanoma of the left scapula, TD 16 mm, exophytic ulcerating, invasion stage - III, R0"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 7,
+          "span": "Metastatic malignant melanoma (presumed ID 2018); M1, stage IV"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 12,
+          "span": "Resection of primary tumor (malignant melanoma) on the left upper back (02/2018)"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 9,
+          "span": "Metastatic malignant melanoma (presumed ID 2018); M1, stage IV"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 12,
+          "span": "Resection of primary tumor (malignant melanoma) on the left upper back (02/2018)"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 11,
+          "span": "Metastatic malignant melanoma (presumed ID 2018); M1, stage IV according to UICC"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 9,
+          "span": "Metastatic malignant melanoma (presumed ID 2018); M1, stage IV"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 12,
+          "span": "Resection of primary tumor (malignant melanoma) on the left upper back"
+        }
+      ]
+    },
+    {
+      "condition_name": "Nephrolithiasis",
+      "category": "renal",
+      "subcategory": "structural",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 94,
+          "span": "Nephrolithiasis on the right side"
+        }
+      ]
+    },
+    {
+      "condition_name": "Osteopenia with degenerative skeletal changes",
+      "category": "musculoskeletal",
+      "subcategory": "degenerative",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 101,
+          "span": "Osteopenia with degenerative skeletal changes"
+        }
+      ]
+    },
+    {
+      "condition_name": "Struma nodosa",
+      "category": "metabolic_endocrine",
+      "subcategory": "thyroid",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 80,
+          "span": "Struma nodosa with several hypodense nodes on the right side up to max. approx. 1 cm"
+        }
+      ]
+    },
+    {
+      "condition_name": "Hemorrhagic metastasis in the right frontal lobe",
+      "category": "cancer",
+      "subcategory": "metastasis",
+      "status": "resolved",
+      "onset": "2020",
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 68,
+          "span": "Hemorrhaged right frontal metastasis from previously diagnosed malignant melanoma (ID 2018)"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 15,
+          "span": "01/20 Microsurgical resection right frontal tumor"
+        }
+      ]
+    },
+    {
+      "condition_name": "Subfascial, epidural, and subdural empyema",
+      "category": "infectious",
+      "subcategory": "bacterial",
+      "status": "resolved",
+      "onset": "2020",
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 134,
+          "span": "Subfascial, epidural, and subdural empyema following resection of right frontal metastasis for malignant melanoma"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 17,
+          "span": "02/20 Excision of empyema"
+        }
+      ]
+    },
+    {
+      "condition_name": "Subsolid pulmonary nodules",
+      "category": "pulmonary",
+      "subcategory": "structural",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 276,
+          "span": "Multiple roundish subsolid nodules found bipulmonary, notably a 4mm nodule in the right upper lobe"
+        }
+      ]
+    },
+    {
+      "condition_name": "Dysplastic nevus with severe atypia",
+      "category": "cancer",
+      "subcategory": "pre_malignant",
+      "status": "active",
+      "onset": "2020",
+      "evidence": [
+        {
+          "note_id": "text_2",
+          "line_no": 60,
+          "span": "Final Diagnosis: Dysplastic nevus with severe atypia; margins appear clear."
+        }
+      ]
+    },
+    {
+      "condition_name": "Cervical lymph node metastasis",
+      "category": "cancer",
+      "subcategory": "metastasis",
+      "status": "active",
+      "onset": "2021",
+      "evidence": [
+        {
+          "note_id": "text_3",
+          "line_no": 26,
+          "span": "PET/CT: Cervical lymph node metastasis"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 50,
+          "span": "The mediastinum also exhibits lymphadenopathy with a dominant node in the prevascular space, measuring 2.2 cm"
+        }
+      ]
+    },
+    {
+      "condition_name": "SARS-CoV-2 infection",
+      "category": "infectious",
+      "subcategory": "viral",
+      "status": "active",
+      "onset": "2021",
+      "evidence": [
+        {
+          "note_id": "text_3",
+          "line_no": 32,
+          "span": "SARS-CoV2 PCR (Nose/Throat): POSITIVE"
+        }
+      ]
+    },
+    {
+      "condition_name": "Pulmonary metastases",
+      "category": "cancer",
+      "subcategory": "metastasis",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 44,
+          "span": "multiple nodular opacities across both lung fields, consistent with metastatic deposits"
+        }
+      ]
+    },
+    {
+      "condition_name": "Cardiac metastasis",
+      "category": "cancer",
+      "subcategory": "metastasis",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 49,
+          "span": "a concerning 2 cm mass abutting the lateral wall of the left ventricle is noted, raising the suspicion for cardiac metastasis"
+        }
+      ]
+    },
+    {
+      "condition_name": "Osseous metastatic disease",
+      "category": "cancer",
+      "subcategory": "metastasis",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 52,
+          "span": "lytic lesions involving the sternum and right 4th rib, consistent with osseous metastatic disease"
+        }
+      ]
+    },
+    {
+      "condition_name": "Hepatic metastases",
+      "category": "cancer",
+      "subcategory": "metastasis",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 55,
+          "span": "Liver shows multiple hypodense lesions throughout both lobes, indicative of metastatic spread"
+        }
+      ]
+    },
+    {
+      "condition_name": "Muscular metastasis",
+      "category": "cancer",
+      "subcategory": "metastasis",
+      "status": "active",
+      "onset": "1 January 1966",
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 60,
+          "span": "a 2.5 cm mass identified within the left psoas muscle, consistent with muscular metastasis"
+        }
+      ]
+    }
+  ]
+}

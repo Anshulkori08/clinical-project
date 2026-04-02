@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Patient data (private/large)
+train/patient_*/
+dev/patient_*/
+train/labels/
+
+# Generated outputs
+train_output/
+dev_output/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

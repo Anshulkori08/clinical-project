@@ -1,0 +1,240 @@
+{
+  "patient_id": "patient_15",
+  "conditions": [
+    {
+      "condition_name": "Bronchopneumonia",
+      "category": "infectious",
+      "subcategory": "bacterial",
+      "status": "resolved",
+      "onset": "April 2009",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 8,
+          "span": "Bronchopneumonia"
+        }
+      ]
+    },
+    {
+      "condition_name": "Classic Galactosemia",
+      "category": "metabolic_endocrine",
+      "subcategory": "genetic_metabolic",
+      "status": "active",
+      "onset": "July 1979",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 10,
+          "span": "Classic Galactosemia"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 8,
+          "span": "Galactosemia"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 8,
+          "span": "Galactosemia"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 10,
+          "span": "Galactosemia"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 9,
+          "span": "Galactosemia"
+        },
+        {
+          "note_id": "text_5",
+          "line_no": 9,
+          "span": "Galactosemia"
+        }
+      ]
+    },
+    {
+      "condition_name": "Osteopenia",
+      "category": "musculoskeletal",
+      "subcategory": "degenerative",
+      "status": "active",
+      "onset": "February 2015",
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 10,
+          "span": "Osteopenia"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 10,
+          "span": "Osteopenia"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 12,
+          "span": "Osteopenia"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 11,
+          "span": "Osteopenia"
+        },
+        {
+          "note_id": "text_5",
+          "line_no": 11,
+          "span": "Osteopenia"
+        }
+      ]
+    },
+    {
+      "condition_name": "Vitamin D deficiency",
+      "category": "metabolic_endocrine",
+      "subcategory": "nutritional_deficiency",
+      "status": "active",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 22,
+          "span": "Vitamin D deficiency"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 22,
+          "span": "Vitamin D deficiency"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 24,
+          "span": "Vitamin D deficiency"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 23,
+          "span": "Vitamin D deficiency"
+        },
+        {
+          "note_id": "text_5",
+          "line_no": 23,
+          "span": "Vitamin D deficiency"
+        }
+      ]
+    },
+    {
+      "condition_name": "Elbow fracture",
+      "category": "musculoskeletal",
+      "subcategory": "fracture",
+      "status": "resolved",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 26,
+          "span": "Status post elbow fracture left arm"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 26,
+          "span": "Status post elbow fracture left arm"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 28,
+          "span": "Status post elbow fracture left arm"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 27,
+          "span": "Status post elbow fracture left arm"
+        },
+        {
+          "note_id": "text_5",
+          "line_no": 27,
+          "span": "Status post elbow fracture left arm"
+        }
+      ]
+    },
+    {
+      "condition_name": "Recurrent upper respiratory infections",
+      "category": "infectious",
+      "subcategory": "bacterial",
+      "status": "resolved",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_2",
+          "line_no": 43,
+          "span": "recurrent upper respiratory tract infections"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 45,
+          "span": "recurrent upper respiratory infections"
+        }
+      ]
+    },
+    {
+      "condition_name": "Gastroenteritis",
+      "category": "gastrointestinal",
+      "subcategory": "inflammatory_bowel",
+      "status": "resolved",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_2",
+          "line_no": 43,
+          "span": "gastroenteritis"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 45,
+          "span": "gastroenteritis"
+        }
+      ]
+    },
+    {
+      "condition_name": "Anemia",
+      "category": "hematological",
+      "subcategory": "cytopenia",
+      "status": "active",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 101,
+          "span": "Hemoglobin: 10.1 g/dL"
+        }
+      ]
+    },
+    {
+      "condition_name": "Hepatomegaly",
+      "category": "gastrointestinal",
+      "subcategory": "hepatic",
+      "status": "active",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_5",
+          "line_no": 201,
+          "span": "Minimal liver enlargement"
+        }
+      ]
+    },
+    {
+      "condition_name": "Cholelithiasis",
+      "category": "gastrointestinal",
+      "subcategory": "biliary",
+      "status": "active",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_5",
+          "line_no": 204,
+          "span": "Gallbladder and bile ducts continue to show sludge-like concrements"
+        }
+      ]
+    }
+  ]
+}

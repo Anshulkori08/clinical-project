@@ -1,0 +1,374 @@
+{
+  "patient_id": "patient_17",
+  "conditions": [
+    {
+      "condition_name": "COVID-19 pneumonia",
+      "category": "infectious",
+      "subcategory": "bacterial",
+      "status": "resolved",
+      "onset": "September 2021",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 7,
+          "span": "ARDS in the context of a COVID-19 infection"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 6,
+          "span": "ARDS due to COVID-19 pneumonia with superinfection by Aspergillus fumigatus"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 9,
+          "span": "COVID-19 with severe ARDS"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 8,
+          "span": "COVID-19 with severe ARDS"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 16,
+          "span": "COVID-19 with severe ARDS"
+        }
+      ]
+    },
+    {
+      "condition_name": "Pulmonary superinfection with Aspergillus fumigatus",
+      "category": "infectious",
+      "subcategory": "fungal",
+      "status": "resolved",
+      "onset": "October 2021",
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 6,
+          "span": "ARDS due to COVID-19 pneumonia with superinfection by Aspergillus fumigatus"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 48,
+          "span": "Upon detection of Aspergillus in tracheobronchial secretions"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 22,
+          "span": "Pulmonary superinfection with detection of Aspergillus fumigatus"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 23,
+          "span": "Pulmonary superinfection with detection of Aspergillus fumigatus"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 31,
+          "span": "Pulmonary superinfection with detection of Aspergillus fumigatus"
+        }
+      ]
+    },
+    {
+      "condition_name": "Severe Acute Respiratory Distress Syndrome (ARDS)",
+      "category": "pulmonary",
+      "subcategory": "acute_respiratory",
+      "status": "resolved",
+      "onset": "September 2021",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 7,
+          "span": "ARDS in the context of a COVID-19 infection"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 6,
+          "span": "ARDS due to COVID-19 pneumonia with superinfection by Aspergillus fumigatus"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 8,
+          "span": "COVID-19 with severe ARDS"
+        }
+      ]
+    },
+    {
+      "condition_name": "Uveitis",
+      "category": "immunological",
+      "subcategory": "autoimmune",
+      "status": "active",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 14,
+          "span": "Uveitis"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 16,
+          "span": "Uveitis"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 40,
+          "span": "Uveitis"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 41,
+          "span": "Uveitis"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 49,
+          "span": "Uveitis"
+        }
+      ]
+    },
+    {
+      "condition_name": "Bronchial asthma",
+      "category": "pulmonary",
+      "subcategory": "obstructive",
+      "status": "active",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 16,
+          "span": "Bronchial asthma"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 18,
+          "span": "Bronchial asthma"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 42,
+          "span": "Bronchial asthma"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 43,
+          "span": "Bronchial asthma"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 51,
+          "span": "Bronchial asthma"
+        }
+      ]
+    },
+    {
+      "condition_name": "Arterial hypertension",
+      "category": "cardiovascular",
+      "subcategory": "hypertensive",
+      "status": "active",
+      "onset": "May 2021",
+      "evidence": [
+        {
+          "note_id": "text_0",
+          "line_no": 18,
+          "span": "Arterial hypertension"
+        },
+        {
+          "note_id": "text_1",
+          "line_no": 20,
+          "span": "Arterial hypertension"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 44,
+          "span": "Arterial hypertension"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 45,
+          "span": "Arterial hypertension"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 53,
+          "span": "Arterial hypertension"
+        }
+      ]
+    },
+    {
+      "condition_name": "Rheumatoid arthritis",
+      "category": "immunological",
+      "subcategory": "autoimmune",
+      "status": "active",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_1",
+          "line_no": 14,
+          "span": "Rheumatoid arthritis"
+        },
+        {
+          "note_id": "text_2",
+          "line_no": 38,
+          "span": "Rheumatoid arthritis"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 39,
+          "span": "Rheumatoid arthritis"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 47,
+          "span": "Rheumatoid arthritis"
+        }
+      ]
+    },
+    {
+      "condition_name": "Bacteremia with Staphylococcus aureus",
+      "category": "infectious",
+      "subcategory": "bacterial",
+      "status": "resolved",
+      "onset": "October 2021",
+      "evidence": [
+        {
+          "note_id": "text_2",
+          "line_no": 26,
+          "span": "Bacteremia with detection of Staphylococcus aureus in blood culture"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 27,
+          "span": "Bacteremia with detection of Staphylococcus aureus in blood culture"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 35,
+          "span": "Bacteremia with detection of Staphylococcus aureus in blood culture on 10/19/21"
+        }
+      ]
+    },
+    {
+      "condition_name": "Thrombophlebitis of the right forearm",
+      "category": "cardiovascular",
+      "subcategory": "vascular",
+      "status": "resolved",
+      "onset": "October 2021",
+      "evidence": [
+        {
+          "note_id": "text_2",
+          "line_no": 31,
+          "span": "Thrombophlebitis of the right forearm"
+        },
+        {
+          "note_id": "text_3",
+          "line_no": 32,
+          "span": "Thrombophlebitis of the right forearm"
+        },
+        {
+          "note_id": "text_4",
+          "line_no": 40,
+          "span": "Thrombophlebitis of the right forearm"
+        }
+      ]
+    },
+    {
+      "condition_name": "Congenital cyst in the right lower lobe",
+      "category": "pulmonary",
+      "subcategory": "structural",
+      "status": "resolved",
+      "onset": null,
+      "evidence": [
+        {
+          "note_id": "text_3",
+          "line_no": 299,
+          "span": "there is an entirely echo-free cystic structure with a slightly lobulated contour"
+        }
+      ]
+    },
+    {
+      "condition_name": "Cardiomegaly",
+      "category": "cardiovascular",
+      "subcategory": "structural",
+      "status": "active",
+      "onset": "October 2021",
+      "evidence": [
+        {
+          "note_id": "text_3",
+          "line_no": 198,
+          "span": "Left-sided heart prominence with mild stasis/capillary leak"
+        }
+      ]
+    },
+    {
+      "condition_name": "Pleural effusion",
+      "category": "pulmonary",
+      "subcategory": "structural",
+      "status": "active",
+      "onset": "October 2021",
+      "evidence": [
+        {
+          "note_id": "text_3",
+          "line_no": 197,
+          "span": "Small bilateral pleural effusions"
+        }
+      ]
+    },
+    {
+      "condition_name": "Post-COVID myocarditis",
+      "category": "cardiovascular",
+      "subcategory": "structural",
+      "status": "active",
+      "onset": "October 2021",
+      "evidence": [
+        {
+          "note_id": "text_3",
+          "line_no": 399,
+          "span": "post-COVID myocarditis"
+        }
+      ]
+    },
+    {
+      "condition_name": "Moderately reduced LVEF",
+      "category": "cardiovascular",
+      "subcategory": "structural",
+      "status": "active",
+      "onset": "October 2021",
+      "evidence": [
+        {
+          "note_id": "text_3",
+          "line_no": 360,
+          "span": "moderately reduced LVEF with wall motion abnormalities"
+        }
+      ]
+    },
+    {
+      "condition_name": "Post-Intensive-Care Syndrome",
+      "category": "neurological",
+      "subcategory": "functional",
+      "status": "active",
+      "onset": "September 2021",
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 6,
+          "span": "Suspected Post-Intensive-Care Syndrome with:"
+        }
+      ]
+    },
+    {
+      "condition_name": "ICU-acquired weakness",
+      "category": "neurological",
+      "subcategory": "neuromuscular",
+      "status": "active",
+      "onset": "September 2021",
+      "evidence": [
+        {
+          "note_id": "text_4",
+          "line_no": 10,
+          "span": "ICU-acquired weakness"
+        }
+      ]
+    }
+  ]
+}
